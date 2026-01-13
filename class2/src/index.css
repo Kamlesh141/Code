@@ -1,0 +1,83 @@
+*{
+     padding: 0px;
+     margin: 0px;
+     box-sizing: border-box;
+}
+body{
+     display: flex;
+     justify-content: center;
+align-items: center;
+height: 100vh;
+  background:
+  linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.7)),
+  url("https://th.bing.com/th/id/OIP.whoeDJcRcCDbE1zPsL99mQHaEo?w=291&h=181&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3");
+  background-size: cover;
+/* background-size: cover; */
+}
+.container{
+     width:300px;
+     height:300px;
+}
+.form-container{
+     background: linear-gradient(to right, #667eea, #764ba2);
+     padding: 20px;
+     border-radius: 10px;
+     /* height: 50vh; */
+     /* background-color:purple; */
+}
+.form-toggle{
+     display: flex;
+     width:20vw;
+     font-size:40px;
+     
+}
+button{
+     font-size: 16px;
+     cursor: pointer;
+     font-weight: bold;
+     background-color: white;
+     padding: 10px;
+     width:50%;
+     border:none;
+     border-radius: 10px 10px 0 0;
+     color: blue;
+}
+.form-toggle .active{
+     background-color: cyan;
+}
+.form{
+     width:98%;
+     padding: 20px;
+   /* Offset center */
+background: radial-gradient(circle at top left, #fbc2eb, #a6c1ee);
+
+
+     border: none;
+    
+}
+h2{
+     margin-bottom: 10px;
+     text-transform: capitalize;
+}
+input{
+     width:100%;
+     margin-bottom: 10px;
+     padding: 10px;
+     font-size: 1em;
+}
+a{
+     text-decoration: none;
+   
+}
+.for{
+}
+.btn{
+     background-color: cyan;
+     width:100%;
+     border-radius: 10px;
+     margin-bottom: 10px;
+}
+p{
+     text-align: center;
+}
+/* @import "tailwindcss"; */
